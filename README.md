@@ -18,8 +18,6 @@
 
 ### Open source
 
-![63 merged pull requests across five repositories](assets/merge-strip.svg)
-
 | Repository | Contributions | Merged |
 | --- | --- | ---: |
 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | Browser engine, rendering, automation | [46](https://github.com/context-dot-dev/blood-browser/pulls?q=is%3Apr+author%3AN-NeelPatel+is%3Amerged) |

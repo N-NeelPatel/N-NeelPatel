@@ -44,13 +44,6 @@
 
 ![Backend — Python, Django, FastAPI. Frontend — TypeScript, React, Svelte. Systems — Rust, C++. Infrastructure — Docker, AWS, PostgreSQL. AI — Agents, MCP, LLM integrations.](assets/engineering-dna.svg)
 
-### :zap: Github Stats
+### GitHub stats
 
-<p align="left">
-<a href="https://github.com/N-NeelPatel">
-  <img align="center" height="180px" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=N-NeelPatel&layout=compact&show_icons=true&theme=tokyonight&line_height=27&title_color=FFFFFF"
-</a>
-<a href="https://github.com/N-NeelPatel">
-  <img align="center" height="180px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=N-NeelPatel&layout=compact&&show_icons=true&theme=tokyonight&line_height=27&title_color=FFFFFF"
-</a>
-</p>
+![GitHub stats including stars, commits this year, pull requests, issues and external repositories](assets/github-stats.svg)

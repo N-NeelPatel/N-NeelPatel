@@ -1,4 +1,4 @@
-name: Refresh recently merged pull requests
+name: Refresh profile stats and recent merges
 
 on:
   schedule:
@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - .github/scripts/recent_merges.py
+      - .github/scripts/profile_stats.py
       - .github/workflows/recent-merges.yml
 
 permissions:
@@ -26,11 +27,15 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 .github/scripts/recent_merges.py
+      - name: Update GitHub stats
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/profile_stats.py
       - name: Publish changes
         run: |
-          if git diff --quiet -- README.md; then exit 0; fi
+          if git diff --quiet -- README.md assets/github-stats.svg; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git commit -m "Refresh recently merged pull requests"
+          git add README.md assets/github-stats.svg
+          git commit -m "Refresh profile stats and recent merges"
           git push

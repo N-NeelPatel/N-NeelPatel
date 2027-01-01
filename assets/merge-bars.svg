@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="276" viewBox="0 0 800 276" role="img" aria-labelledby="title desc">
+ <title id="title">63 merged pull requests across five repositories</title>
+ <desc id="desc">context-dot-dev/blood-browser (46), respanai/respan-gateway (8), storytold/anicraft (5), AgentWorkforce/relay (3), calcom/cal.diy (1)</desc>
+ <style>
+ svg{--bg:#ffffff;--line:#d1d9e0;--ink:#1f2328;--dim:#59636e;--track:#eff2f5;--green:#218739;--a:#218739;--b:#098483;--c:#0969da;--d:#8250df;--e:#bf6508}
+ @media (prefers-color-scheme:dark){svg{--bg:#0d1117;--line:#30363d;--ink:#f0f6fc;--dim:#a3afbe;--track:#212830;--green:#3fb950;--a:#56d364;--b:#39c5bf;--c:#58a6ff;--d:#bc8cff;--e:#ffa657}}
+ text{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:var(--ink);font-size:15px;font-variant-numeric:tabular-nums}
+ .head{font-size:19px;font-weight:600;letter-spacing:-.45px}
+ .sub{font-size:14px;fill:var(--dim)}
+ .label{font-size:14px;font-weight:500}
+ .count{font-weight:600}
+ @media (prefers-reduced-motion:no-preference){
+ .bar{transform-box:fill-box;transform-origin:left center;animation:grow 1s cubic-bezier(.22,.7,.2,1) backwards}
+ .tile{animation:appear .26s ease-out backwards}
+ }
+ @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+ @keyframes appear{from{opacity:.06;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
+ </style>
+ <rect x=".5" y=".5" width="799" height="275" rx="12" fill="var(--bg)" stroke="var(--line)"/>
+ <g transform="translate(26 21)" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round">
+ <circle cx="4" cy="4" r="2.5"/><circle cx="4" cy="18" r="2.5"/><circle cx="18" cy="14" r="2.5"/>
+ <path d="M4 6.5v9M4 7c0 5 5 7 11.5 7"/></g>
+ <text class="head" x="60" y="39">Merged pull requests</text>
+ <text class="sub" x="774" y="38" text-anchor="end">63 total</text><text x="26" y="88">context-dot-dev/blood-browser</text>
+   <rect x="302" y="78" width="425" height="10" rx="5" fill="var(--track)"/>
+   <rect class="bar" style="animation-delay:0ms" x="302" y="78" width="425.000" height="10" rx="5" fill="var(--green)"/>
+   <text class="count" x="774" y="88" text-anchor="end">46</text><text x="26" y="129">respanai/respan-gateway</text>
+   <rect x="302" y="119" width="425" height="10" rx="5" fill="var(--track)"/>
+   <rect class="bar" style="animation-delay:95ms" x="302" y="119" width="73.913" height="10" rx="5" fill="var(--green)"/>
+   <text class="count" x="774" y="129" text-anchor="end">8</text><text x="26" y="170">storytold/anicraft</text>
+   <rect x="302" y="160" width="425" height="10" rx="5" fill="var(--track)"/>
+   <rect class="bar" style="animation-delay:190ms" x="302" y="160" width="46.196" height="10" rx="5" fill="var(--green)"/>
+   <text class="count" x="774" y="170" text-anchor="end">5</text><text x="26" y="211">AgentWorkforce/relay</text>
+   <rect x="302" y="201" width="425" height="10" rx="5" fill="var(--track)"/>
+   <rect class="bar" style="animation-delay:285ms" x="302" y="201" width="27.717" height="10" rx="5" fill="var(--green)"/>
+   <text class="count" x="774" y="211" text-anchor="end">3</text><text x="26" y="252">calcom/cal.diy</text>
+   <rect x="302" y="242" width="425" height="10" rx="5" fill="var(--track)"/>
+   <rect class="bar" style="animation-delay:380ms" x="302" y="242" width="9.239" height="10" rx="5" fill="var(--green)"/>
+   <text class="count" x="774" y="252" text-anchor="end">1</text></svg>

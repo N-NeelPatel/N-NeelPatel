@@ -18,6 +18,8 @@
 
 ### Open source
 
+![63 merged pull requests across five repositories](assets/merge-strip.svg)
+
 | Repository | Contributions | Merged |
 | --- | --- | ---: |
 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | Browser engine, rendering, automation | [46](https://github.com/context-dot-dev/blood-browser/pulls?q=is%3Apr+author%3AN-NeelPatel+is%3Amerged) |
@@ -25,6 +27,8 @@
 | [storytold/anicraft](https://github.com/storytold/anicraft) | Rendering, performance | [5](https://github.com/storytold/anicraft/pulls?q=is%3Apr+author%3AN-NeelPatel+is%3Amerged) |
 | [AgentWorkforce/relay](https://github.com/AgentWorkforce/relay) | Agent orchestration, reliability | [3](https://github.com/AgentWorkforce/relay/pulls?q=is%3Apr+author%3AN-NeelPatel+is%3Amerged) |
 | [calcom/cal.diy](https://github.com/calcom/cal.diy) | Error handling | [1](https://github.com/calcom/cal.diy/pulls?q=is%3Apr+author%3AN-NeelPatel+is%3Amerged) |
+
+![Merged pull requests by repository, ranked from 46 for Blood Browser to 1 for Cal.diy](assets/merge-bars.svg)
 
 ### :zap: Github Stats
 

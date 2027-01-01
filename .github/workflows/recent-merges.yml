@@ -1,0 +1,36 @@
+name: Refresh recently merged pull requests
+
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/scripts/recent_merges.py
+      - .github/workflows/recent-merges.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-recent-merges
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Get recent public contributions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/recent_merges.py
+      - name: Publish changes
+        run: |
+          if git diff --quiet -- README.md; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Refresh recently merged pull requests"
+          git push

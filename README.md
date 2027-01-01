@@ -30,6 +30,22 @@
 
 ![Merged pull requests by repository, ranked from 46 for Blood Browser to 1 for Cal.diy](assets/merge-bars.svg)
 
+### Recently merged
+
+<!-- recent-merges:start -->
+
+| Merged | Pull request | Change |
+| --- | --- | --- |
+| 2027-01-01 | [respanai/respan-gateway#506](https://github.com/respanai/respan-gateway/pull/506) | Hide a route preview until its new lookup answers |
+| 2026-12-31 | [context-dot-dev/blood-browser#889](https://github.com/context-dot-dev/blood-browser/pull/889) | Keep inline formatting out of bare Markdown URLs |
+| 2026-12-31 | [AgentWorkforce/relay#2617](https://github.com/AgentWorkforce/relay/pull/2617) | Retain pending Gate cleanups when a retry pass is cancelled |
+
+<!-- recent-merges:end -->
+
+### Engineering DNA
+
+![Backend — Python, Django, FastAPI. Frontend — TypeScript, React, Svelte. Systems — Rust, C++. Infrastructure — Docker, AWS, PostgreSQL. AI — Agents, MCP, LLM integrations.](assets/engineering-dna.svg)
+
 ### :zap: Github Stats
 
 <p align="left">

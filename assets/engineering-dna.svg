@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="252" viewBox="0 0 800 252" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering DNA</title>
+  <desc id="desc">Backend, frontend, systems, infrastructure and AI tools</desc>
+  <style>
+    svg {--bg:#ffffff;--line:#d1d9e0;--rule:#e6e9ed;--ink:#1f2328;--dim:#414b57;--a:#168543;--b:#0969da;--c:#8250df;--d:#ae5a00;--e:#007c85}
+    @media (prefers-color-scheme:dark) {
+      svg {--bg:#0d1117;--line:#30363d;--rule:#252c35;--ink:#f0f6fc;--dim:#c9d1d9;--a:#56d364;--b:#58a6ff;--c:#bc8cff;--d:#ffa657;--e:#39c5cf}
+    }
+    text {font:17px Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:var(--dim)}
+    .area {font-weight:600;fill:var(--ink)}
+    @media (prefers-reduced-motion:no-preference) {
+      .strand {stroke-dasharray:1;animation:draw 1.4s ease-out backwards}
+      .rung {animation:fade .4s ease-out backwards}
+    }
+    @keyframes draw {from {stroke-dashoffset:1} to {stroke-dashoffset:0}}
+    @keyframes fade {from {opacity:0} to {opacity:1}}
+  </style>
+  <rect x=".5" y=".5" width="799" height="251" rx="12" fill="var(--bg)" stroke="var(--line)"/>
+  <g fill="none" stroke-width="2.5" stroke-linecap="round">
+    <path class="strand" pathLength="1" stroke="var(--a)" d="M41 24 C41 58 87 58 87 92 S41 126 41 160 S87 194 87 228"/>
+    <path class="strand" pathLength="1" stroke="var(--b)" d="M87 24 C87 58 41 58 41 92 S87 126 87 160 S41 194 41 228"/>
+  </g>
+  <g class="rung" style="animation-delay:0ms"><path d="M41.0 24.0H87.0" stroke="var(--line)" stroke-width="1.6"/><circle cx="41.0" cy="24.0" r="3.3" fill="var(--a)"/><circle cx="87.0" cy="24.0" r="3.3" fill="var(--b)"/></g>
+  <g class="rung" style="animation-delay:57ms"><path d="M44.4 38.5H83.6" stroke="var(--line)" stroke-width="1.6"/><circle cx="44.4" cy="38.5" r="3.3" fill="var(--a)"/><circle cx="83.6" cy="38.5" r="3.3" fill="var(--b)"/></g>
+  <g class="rung" style="animation-delay:114ms"><path d="M52.9 49.2H75.1" stroke="var(--line)" stroke-width="1.6"/><circle cx="52.9" cy="49.2" r="3.3" fill="var(--a)"/><circle cx="75.1" cy="49.2" r="3.3" fill="var(--b)"/></g>
+  <g class="rung" style="animation-delay:228ms"><path d="M75.1 66.8H52.9" stroke="var(--line)" stroke-width="1.6"/><circle cx="75.1" cy="66.8" r="3.3" fill="var(--a)"/><circle cx="52.9" cy="66.8" r="3.3" fill="var(--b)"/></g>
+  <g class="rung" style="animation-delay:285ms"><path d="M83.6 77.5H44.4" stroke="var(--line)" stroke-width="1.6"/><circle cx="83.6" cy="77.5" r="3.3" fill="var(--a)"/><circle cx="44.4" cy="77.5" r="3.3" fill="var(--b)"/></g>
+  <g class="rung" style="animation-delay:342ms"><path d="M87.0 92.0H41.0" stroke="var(--line)" stroke-width="1.6"/><circle cx="87.0" cy="92.0" r="3.3" fill="var(--a)"/><circle cx="41.0" cy="92.0" r="3.3" fill="var(--b)"/></g>
+  <g class="rung" style="animation-delay:399ms"><path d="M83.6 106.5H44.4" stroke="var(--line)" stroke-width="1.6"/><circle cx="83.6" cy="106.5" r="3.3" fill="var(--a)"/><circle cx="44.4" cy="106.5" r="3.3" fill="var(--b)"/></g>
+  <g class="rung" style="animation-delay:456ms"><path d="M75.1 117.2H52.9" stroke="var(--line)" stroke-width="1.6"/><circle cx="75.1" cy="117.2" r="3.3" fill="var(--a)"/><circle cx="52.9" cy="117.2" r="3.3" fill="var(--b)"/></g>
+  <g class="rung" style="animation-delay:570ms"><path d="M52.9 134.8H75.1" stroke="var(--line)" stroke-width="1.6"/><circle cx="52.9" cy="134.8" r="3.3" fill="var(--a)"/><circle cx="75.1" cy="134.8" r="3.3" fill="var(--b)"/></g>
+  <g class="rung" style="animation-delay:627ms"><path d="M44.4 145.5H83.6" stroke="var(--line)" stroke-width="1.6"/><circle cx="44.4" cy="145.5" r="3.3" fill="var(--a)"/><circle cx="83.6" cy="145.5" r="3.3" fill="var(--b)"/></g>
+  <g class="rung" style="animation-delay:684ms"><path d="M41.0 160.0H87.0" stroke="var(--line)" stroke-width="1.6"/><circle cx="41.0" cy="160.0" r="3.3" fill="var(--a)"/><circle cx="87.0" cy="160.0" r="3.3" fill="var(--b)"/></g>
+  <g class="rung" style="animation-delay:741ms"><path d="M44.4 174.5H83.6" stroke="var(--line)" stroke-width="1.6"/><circle cx="44.4" cy="174.5" r="3.3" fill="var(--a)"/><circle cx="83.6" cy="174.5" r="3.3" fill="var(--b)"/></g>
+  <g class="rung" style="animation-delay:798ms"><path d="M52.9 185.2H75.1" stroke="var(--line)" stroke-width="1.6"/><circle cx="52.9" cy="185.2" r="3.3" fill="var(--a)"/><circle cx="75.1" cy="185.2" r="3.3" fill="var(--b)"/></g>
+  <g class="rung" style="animation-delay:912ms"><path d="M75.1 202.8H52.9" stroke="var(--line)" stroke-width="1.6"/><circle cx="75.1" cy="202.8" r="3.3" fill="var(--a)"/><circle cx="52.9" cy="202.8" r="3.3" fill="var(--b)"/></g>
+  <g class="rung" style="animation-delay:969ms"><path d="M83.6 213.5H44.4" stroke="var(--line)" stroke-width="1.6"/><circle cx="83.6" cy="213.5" r="3.3" fill="var(--a)"/><circle cx="44.4" cy="213.5" r="3.3" fill="var(--b)"/></g>
+  <g class="rung" style="animation-delay:1026ms"><path d="M87.0 228.0H41.0" stroke="var(--line)" stroke-width="1.6"/><circle cx="87.0" cy="228.0" r="3.3" fill="var(--a)"/><circle cx="41.0" cy="228.0" r="3.3" fill="var(--b)"/></g>
+  <circle cx="137" cy="38" r="4" fill="var(--a)"/><text x="156" y="44" class="area">Backend</text><text x="344" y="44">Python · Django · FastAPI</text>
+  <path d="M128 60H770" stroke="var(--rule)"/>
+  <circle cx="137" cy="82" r="4" fill="var(--b)"/><text x="156" y="88" class="area">Frontend</text><text x="344" y="88">TypeScript · React · Svelte</text>
+  <path d="M128 104H770" stroke="var(--rule)"/>
+  <circle cx="137" cy="126" r="4" fill="var(--c)"/><text x="156" y="132" class="area">Systems</text><text x="344" y="132">Rust · C++</text>
+  <path d="M128 148H770" stroke="var(--rule)"/>
+  <circle cx="137" cy="170" r="4" fill="var(--d)"/><text x="156" y="176" class="area">Infrastructure</text><text x="344" y="176">Docker · AWS · PostgreSQL</text>
+  <path d="M128 192H770" stroke="var(--rule)"/>
+  <circle cx="137" cy="214" r="4" fill="var(--e)"/><text x="156" y="220" class="area">AI</text><text x="344" y="220">Agents · MCP · LLM integrations</text>
+</svg>

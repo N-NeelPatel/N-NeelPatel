@@ -16,6 +16,16 @@
 <!-- ## Watch my contributions get eaten by a snake 🐍
 ![snake gif](https://github.com/N-NeelPatel/Actions/blob/output/github-contribution-grid-snake.svg) -->
 
+### Open source
+
+| Repository | Contributions | Merged |
+| --- | --- | ---: |
+| [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | Browser engine, rendering, automation | [46](https://github.com/context-dot-dev/blood-browser/pulls?q=is%3Apr+author%3AN-NeelPatel+is%3Amerged) |
+| [respanai/respan-gateway](https://github.com/respanai/respan-gateway) | AI gateway, provider integrations | [8](https://github.com/respanai/respan-gateway/pulls?q=is%3Apr+author%3AN-NeelPatel+is%3Amerged) |
+| [storytold/anicraft](https://github.com/storytold/anicraft) | Rendering, performance | [5](https://github.com/storytold/anicraft/pulls?q=is%3Apr+author%3AN-NeelPatel+is%3Amerged) |
+| [AgentWorkforce/relay](https://github.com/AgentWorkforce/relay) | Agent orchestration, reliability | [3](https://github.com/AgentWorkforce/relay/pulls?q=is%3Apr+author%3AN-NeelPatel+is%3Amerged) |
+| [calcom/cal.diy](https://github.com/calcom/cal.diy) | Error handling | [1](https://github.com/calcom/cal.diy/pulls?q=is%3Apr+author%3AN-NeelPatel+is%3Amerged) |
+
 ### :zap: Github Stats
 
 <p align="left">
